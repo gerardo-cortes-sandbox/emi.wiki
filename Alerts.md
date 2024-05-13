@@ -3,21 +3,21 @@ Description of the alert and how to troubleshoot it
 
 ## No pods available
 EMI-API pods are 0 and should be at least 1
-- link to the dashboard that shows the amount of available pods
+- [[link to the dashboard that shows the amount of available pods|Monitoring]]
 
 troubleshoot: try to restart the service
-- link to the runbook on [how to restart](https://github.com/gerardo-cortes-sandbox/emi/wiki/Runbooks#how-to-restart)
+- link to the runbook on [[how to restart|Runbooks#how-to-restart]]
 
 ## Error connecting to DB
 Connection to the DB is timing out
-- link to the application logs that show errors
+- [[link to the application logs that show errors|Logging]]
 
 troubleshoot: Contact DevOps and pray
 - email or contact of the DB responsible 
 
 ## High Latency
 EMI-API response time is taking too long
-- link to the application dashboard
+- [[link to the application dashboard|Monitoring]]
 
 troubleshoot: scale up
-- link to the runbook on [how to scale up](https://github.com/gerardo-cortes-sandbox/emi/wiki/Runbooks#how-to-scale-up)
+- link to the runbook on [[how to scale up|Runbooks#how-to-scale-up]]
