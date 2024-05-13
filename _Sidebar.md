@@ -8,7 +8,7 @@
   * Deployment
   * Quality control
 * 👷‍♂️ Operations
-  * Logging
-  * Monitoring
-  * Alerts
-  * Runbooks
+  * [[Logging|Logging]]
+  * [[Monitoring|Monitoring]]
+  * [[Alerts|Alerts]]
+  * [[Runbooks|Runbooks]]
