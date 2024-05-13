@@ -10,6 +10,7 @@ System(systemAlias, "EMI System", "Allow customers calculate EMI for a loan")
 
 Rel(personAlias, systemAlias, "view historical and calculates EMI using")
 
+UpdateLayoutConfig($c4ShapeInRow="1")
 ```
 
 ## Functional requirements
