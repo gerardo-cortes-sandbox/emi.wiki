@@ -3,8 +3,6 @@
 ```mermaid
 C4Component
 
-title Component diagram
-
 Person(user, "User", "a customer of the bank")
 
 System_Boundary(b1, "EMI System") {
@@ -20,3 +18,19 @@ Rel(ui, api, "Uses", "HTTP/JSON")
 UpdateLayoutConfig($c4ShapeInRow="3")
 
 ```
+
+## EMI-UI
+Provides the functionality to users via web browser
+- TypeScript
+- Angular
+
+## EMI-API
+Provides functionality via JSON/REST API
+- Java
+- Spring Boot
+- Maven
+
+## DB
+Storage calculations and user data.
+- Relational Database Schema
+- H2
