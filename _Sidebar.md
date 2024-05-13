@@ -1,11 +1,18 @@
 * [[Introduction|Home]]
-* Functionality
+* 👨‍💼 Functionality
   * [[System Context|System-Context]]
-    * [[Funtional Requirements|System-Context#Funtional-Requirements]]
+    * [[Functional Requirements|System-Context#Funtional-Requirements]]
   * [[Containers|Containers]]
     * [[UI|Containers#EMI-UI]]
     * [[API|Containers#EMI-API]]
     * [[DB|Containers#DB]]
   * [[Glossary|Glossary]]
-* Development
+* 👨‍💻 Development
   * [[Local Development|Local-Development]]
+  * Deployment
+  * Quality control
+* 👷‍♂️ Operations
+  * Logging
+  * Monitoring
+  * Alerts
+  * Runbooks
