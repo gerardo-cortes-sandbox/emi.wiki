@@ -1,4 +1,4 @@
-* [[Introduction|Home]]
+* [[🏠 Introduction|Home]]
 * 👨‍💼 Functionality
   * [[System Context|System-Context]]
     * [[Functional Requirements|System-Context#Funtional-Requirements]]
