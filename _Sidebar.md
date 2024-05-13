@@ -2,6 +2,7 @@
 * Functionality
   * [[System Context|System-Context]]
   * [[Containers|Containers]]
-    * [[UI|Containers#UI]]
-    * [[API|Containers#API]]
+    * [[UI|Containers#EMI-UI]]
+    * [[API|Containers#EMI-API]]
+    * [[DB|Containers#DB]]
   * [[Glossary|Glossary]]
