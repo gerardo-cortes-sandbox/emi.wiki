@@ -5,8 +5,8 @@ C4Context
 
 title System Context diagram
 
-Person(personAlias, "Customer", "a customer of the bank")
-System(systemAlias, "EMI System", "Allow customers calculate EMI for a loan")
+Person(personAlias, "User", "a customer of the bank")
+System(systemAlias, "EMI Calculator", "Allow customers calculate EMI for a loan")
 
 Rel(personAlias, systemAlias, "view historical and calculates EMI using")
 
