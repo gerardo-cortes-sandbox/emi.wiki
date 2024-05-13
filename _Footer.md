@@ -1,1 +1,1 @@
-EMI project - 2024
+EMI calculator - 2024
