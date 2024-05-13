@@ -3,8 +3,6 @@
 ```mermaid
 C4Context
 
-title System Context diagram
-
 Person(personAlias, "User", "a customer of the bank")
 System(systemAlias, "EMI Calculator", "Allow customers calculate EMI for a loan")
 
