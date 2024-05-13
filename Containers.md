@@ -15,7 +15,7 @@ System_Boundary(b1, "EMI System") {
 
 Rel(user, ui, "view historical and calculates using", HTTP)
 Rel(api, db, "Reads/Writes")
-Rel(ui, api, "Uses", HTTP/JSON)
+Rel(ui, api, "Uses", "HTTP/JSON")
 
 UpdateLayoutConfig($c4ShapeInRow="3")
 
