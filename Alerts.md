@@ -20,4 +20,4 @@ EMI-API response time is taking too long
 - link to the application dashboard
 
 troubleshoot: scale up
-- link to the runbook on [how to scale up](https://github.com/gerardo-cortes-sandbox/emi/wiki/Runbooks#https://github.com/gerardo-cortes-sandbox/emi/wiki/Runbooks#how-to-restart)
+- link to the runbook on [how to scale up](https://github.com/gerardo-cortes-sandbox/emi/wiki/Runbooks#how-to-scale-up)
