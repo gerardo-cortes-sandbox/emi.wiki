@@ -5,7 +5,7 @@
   * [[Glossary|Glossary]]
 * 👨‍💻 Development
   * [[Local Development|Local-Development]]
-  * Deployment
+  * [[Infrastructure|Infrastructure]]
   * Quality control
 * 👷‍♂️ Operations
   * [[Logging|Logging]]
